@@ -1,5 +1,5 @@
 # Закрывающий тег
 
-Проектная работа 4-го спринта Яндекс Практикума.
+Проектная работа Яндекс Практикума.
 
-https://github.com/zoricanikolic/zakrivayuschiy-teg-f
+https://github.com/zoricanikolic/zakrivayuschiy-teg-ad
